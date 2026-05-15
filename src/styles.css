@@ -1,42 +1,50 @@
 :root {
-   --bg-primary: #0E1113;
-  --bg-secondary: #2A3236;
-  --bg-tertiary: #2A3236;
+  --bg-primary: #0e1113;
+  --bg-secondary: #2a3236;
+  --bg-tertiary: #2a3236;
 
-  --primary: #FF4500;
+  --primary: #ff4500;
   --primary-glow: #ff3300;
 
-  --secondary: #115BCA;
+  --secondary: #115bca;
 
-  --accent: #00E5FF;
+  --accent: #00e5ff;
 
-  --danger: #FF4D6D;
+  --danger: #ff4d6d;
 
-  --success: #34D399;
+  --success: #34d399;
 
-  --text-primary: #EEF1E5;
-  --text-secondary: #B7CAD4;
-  --text-muted: #748790  ;
+  --text-primary: #eef1e5;
+  --text-secondary: #b7cad4;
+  --text-muted: #748790;
 
-  --border: #26282A;
-  --border-strong: #3E4142;
+  --border: #26282a;
+  --border-strong: #3e4142;
 
   --glow-primary: 0 0 12px rgba(79, 140, 255, 0.6);
   --glow-accent: 0 0 14px rgba(0, 229, 255, 0.7);
   --sidebar-width: 18.75rem;
+  --header-height: 4.3125rem;
 }
-html{
+html {
   font-family: 'Reddit Sans';
   background-color: var(--bg-primary);
+  color: var(--text-primary);
 }
-button, input{
+button,
+input {
   font-family: 'Reddit Sans';
-}
-svg{
   color:var(--text-primary);
-  width:1.5rem;
-  height:auto;  
 }
-h1,h2,h3,h4,p{
-  margin:0;
+svg {
+  color: var(--text-primary);
+  width: 1.5rem;
+  height: auto;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
 }
