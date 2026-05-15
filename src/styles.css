@@ -1,0 +1,42 @@
+:root {
+   --bg-primary: #0E1113;
+  --bg-secondary: #2A3236;
+  --bg-tertiary: #2A3236;
+
+  --primary: #FF4500;
+  --primary-glow: #ff3300;
+
+  --secondary: #115BCA;
+
+  --accent: #00E5FF;
+
+  --danger: #FF4D6D;
+
+  --success: #34D399;
+
+  --text-primary: #EEF1E5;
+  --text-secondary: #B7CAD4;
+  --text-muted: #748790  ;
+
+  --border: #26282A;
+  --border-strong: #3E4142;
+
+  --glow-primary: 0 0 12px rgba(79, 140, 255, 0.6);
+  --glow-accent: 0 0 14px rgba(0, 229, 255, 0.7);
+  --sidebar-width: 18.75rem;
+}
+html{
+  font-family: 'Reddit Sans';
+  background-color: var(--bg-primary);
+}
+button, input{
+  font-family: 'Reddit Sans';
+}
+svg{
+  color:var(--text-primary);
+  width:1.5rem;
+  height:auto;  
+}
+h1,h2,h3,h4,p{
+  margin:0;
+}

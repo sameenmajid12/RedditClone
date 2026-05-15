@@ -1,0 +1,68 @@
+.sidebar-wrapper {
+  position: fixed;
+  left: 0;
+  top: 69px;
+  bottom: 0;
+  padding: 1rem 1rem;
+  box-sizing: border-box;
+  border-right: 1px solid var(--border-strong);
+  width: var(--sidebar-width);
+  box-sizing: border-box;
+}
+
+.logo {
+  max-width: 10rem;
+  padding: 2rem 0;
+}
+.quicklinks {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+.item-wrapper {
+  color: white;
+  display: flex;
+  align-items: center;
+  column-gap: 0.75rem;
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+}
+.item-wrapper ion-icon {
+  font-size: 1.25rem;
+}
+.active{
+  background-color: var(--bg-tertiary);
+}
+.communities {
+  padding: 1rem 0;
+  row-gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--border);
+  padding-bottom:1.5rem;
+}
+.communities-header {
+  color: var(--text-muted);
+  font-weight: 300;
+  font-size: 0.875rem;
+  padding-bottom: 0.75rem;
+}
+.communities-wrapper {
+  display: flex;
+  align-items: center;
+  column-gap: 0.625rem;
+  color:var(--text-primary);
+  text-decoration: none;
+  font-weight: 400;
+}
+.community-image {
+  width: 2rem;
+  border-radius: 1rem;
+}
+
+.settings-icon{
+  font-size: 2rem;
+  color: var(--text-primary);
+  padding:1rem 0;
+}
