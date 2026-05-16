@@ -1,3 +1,6 @@
-.body-wrapper{
+.body-wrapper {
   position: relative;
+  padding-left:var(--sidebar-width);
+  padding-top:var(--header-height);
 }
+

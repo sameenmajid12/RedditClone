@@ -1,13 +1,15 @@
 .sidebar-wrapper {
   position: fixed;
   left: 0;
-  top: 69px;
+  top: var(--header-height);
   bottom: 0;
   padding: 1rem 1rem;
   box-sizing: border-box;
   border-right: 1px solid var(--border-strong);
   width: var(--sidebar-width);
   box-sizing: border-box;
+  position: fixed;
+  height: calc(100vh - var(--header-height));
 }
 
 .logo {
