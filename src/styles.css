@@ -48,3 +48,7 @@ h4,
 p {
   margin: 0;
 }
+.main-padding{
+  padding-left:20rem;
+  padding-right:40rem;
+}
