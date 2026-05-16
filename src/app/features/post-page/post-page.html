@@ -1,0 +1,29 @@
+<div class="post-page-wrapper main-padding">
+  <ion-icon (click)="goBack()" class="back-arrow" name="arrow-back-circle-outline"></ion-icon>
+  <app-post-card [post]="post"></app-post-card>
+  <div class="comments-wrapper">
+    <input class="create-comment" placeholder="Join the conversation" />
+    <div class="comments-content-wrapper">
+      @for (comment of post.comments; track comment) {
+        <div class="comment">
+          <div class="comment-header">
+            <img class="comment-author-image" src="/images/avatar_default.png" />
+            <p class="comment-author">PoopyPants13</p>
+            <p class="comment-date">• 18h ago</p>
+          </div>
+          <p class="comment-content">{{ comment }}</p>
+          <div class="comment-actions-wrapper">
+            <div class="comment-action">
+              <ion-icon name="arrow-up-circle-outline"></ion-icon>
+              <p>24</p>
+            </div>
+            <div class="comment-action">
+              <ion-icon name="arrow-down-circle-outline"></ion-icon>
+              <p>2</p>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</div>

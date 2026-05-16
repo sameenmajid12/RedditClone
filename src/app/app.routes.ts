@@ -5,6 +5,7 @@ import { Popular } from './features/popular/popular';
 import { Profile } from './features/profile/profile';
 import { Settings } from './features/settings/settings';
 import { Create } from './features/create/create';
+import { PostPage } from './features/post-page/post-page';
 
 export const routes: Routes = [
   {
@@ -32,6 +33,10 @@ export const routes: Routes = [
         path: 'settings',
         component: Settings,
       },
+      {
+        path:'post/:id',
+        component:PostPage
+      }
     ],
   },
 ];
