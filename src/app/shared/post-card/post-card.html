@@ -1,7 +1,17 @@
 <div class="post-wrapper">
   <div class="post-header">
-    <img class="post-community-image" src="/images/community1.webp" />
-    <p class="post-community">r/{{ post.postCommunity.name }}</p>
+    <img
+      [class]="type === 'home' ? 'post-community-image' : 'post-author-image'"
+      [src]="type === 'home' ? post.postCommunity.communityIcon : '/images/avatar_default.png'"
+    />
+    <p
+      class="post-community"
+      [routerLink]="
+        type === 'home' ? ['/community', post.postCommunity.id] : ['/user', post.author.id]
+      "
+    >
+      {{ type === 'home' ? 'r/' + post.postCommunity.name : post.author.username }}
+    </p>
     <p class="post-time">• 42 mins ago</p>
   </div>
   <div [routerLink]="['/post', post.id]" class="post-content-wrapper">

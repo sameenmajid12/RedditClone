@@ -39,6 +39,8 @@ export class PostPage {
       createdAt: new Date(),
       posts: [],
       members: [],
+       coverPhoto:'/images/banner.jpg',
+      communityIcon:'/images/community1.webp'
     },
     upvotes: 10,
     downvotes: 0,

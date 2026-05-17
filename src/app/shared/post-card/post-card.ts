@@ -9,6 +9,7 @@ import { RouterLink } from '@angular/router';
   schemas:[CUSTOM_ELEMENTS_SCHEMA]
 })
 export class PostCard {
+  @Input() type!: string;
   @Input() post!: Post;
   get score():number{
     return this.post.upvotes - this.post.downvotes;

@@ -19,6 +19,7 @@
 .post-community{
   font-size: 0.875rem;
   color:var(--text-secondary);
+  cursor: pointer;
 }
 .post-time{
   font-size: 0.875rem;
@@ -68,4 +69,11 @@
   align-items: center;
   justify-content: center;
   border-radius: 4rem;
+}
+.post-author-image{
+  width: 1.75rem;
+  border-radius: 10rem;
+}
+.post-community:hover{
+  color: var(--secondary);
 }
