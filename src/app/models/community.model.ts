@@ -6,5 +6,7 @@ export interface Community{
   posts:Post[],
   members:User[],
   name:string,
+  coverPhoto:string,
+  communityIcon:string,
   createdAt:Date
 }

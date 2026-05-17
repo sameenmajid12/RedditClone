@@ -6,6 +6,7 @@ import { Profile } from './features/profile/profile';
 import { Settings } from './features/settings/settings';
 import { Create } from './features/create/create';
 import { PostPage } from './features/post-page/post-page';
+import { CommunityPage } from './features/community-page/community-page';
 
 export const routes: Routes = [
   {
@@ -36,6 +37,10 @@ export const routes: Routes = [
       {
         path:'post/:id',
         component:PostPage
+      },
+      {
+        path:'community/:id',
+        component:CommunityPage
       }
     ],
   },

@@ -1,0 +1,21 @@
+<div class="community-page-wrapper">
+  <div class="community-page-header">
+    <img class="cover-photo" [src]="community.coverPhoto"/>
+    <div class="community-page-header-content">
+      <div class="community-page-header-left">
+        <img class="community-icon" [src]="community.communityIcon"/>
+        <h2>r/{{community.name}}</h2>
+      </div>
+      <div class="community-page-header-right">
+        <button class="create-post-button">
+          <ion-icon name="add-outline"></ion-icon>
+          <p>Create post</p>
+        </button>
+        <button>Join</button>
+      </div>
+    </div>
+  </div>
+  <div class="community-page-posts">
+    <app-post-card [post]="post" type="community"></app-post-card>
+  </div>
+</div>
